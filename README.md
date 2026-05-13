@@ -1,2 +1,5 @@
-# BookClub
-Repo para BookClub
+# Bookish: The Ultimate Book Club Companion
+
+**Bookish** is a streamlined community platform designed to bring readers together and eliminate the logistical headaches of running a book club. The app allows users to easily create or join book clubs, organize meeting schedules, and engage in deep literary discussions through dedicated forum threads. Beyond social features, it acts as a personal reading hub where members can rate their latest reads, share reviews, and track their progress through detailed reading statistics and streaks.
+
+Built with a focus on simplicity and connection, Bookish features a clean interface for managing your "To-Be-Read" (TBR) pile and interacting with a global community of bibliophiles. Whether you’re looking to host a private group for close friends or dive into public genre-specific forums, Bookish provides all the tools necessary to quantify your reading habits and stay engaged with the stories you love.
