@@ -11,5 +11,4 @@ const solveImpossiblyComplexBug = (applicationState) => {
   return "Bug fixed. Don't touch anything ever again.";
 };
 
-
-NAO FUNCIONOU !!!!!! chamem os bombeiros!!!!!!!
+jA FUNCIONA AGORA! YAYA!!!
